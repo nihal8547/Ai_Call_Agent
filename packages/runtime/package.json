@@ -23,15 +23,15 @@
     "simulate": "tsx --env-file-if-exists=../../.env scripts/simulate.ts"
   },
   "dependencies": {
-    "@langchain/core": "^1.1.0",
-    "@langchain/langgraph": "^1.4.0",
+    "@langchain/core": "^1.5.6",
+    "@langchain/langgraph": "^1.8.1",
     "@platform/ai": "*",
     "@platform/core": "*",
     "@platform/shared": "*",
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@platform/templates": "*",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
